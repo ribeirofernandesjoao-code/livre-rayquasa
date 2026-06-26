@@ -1,0 +1,210 @@
+
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rayquaza - Pixelmon e Cobblemon</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🐉 Rayquaza</h1>
+    <p>O Guardião dos Céus</p>
+</header>
+
+<nav>
+<a href="#historia">História</a>
+<a href="#pixelmon">Pixelmon</a>
+<a href="#cobblemon">Cobblemon</a>
+<a href="#anime">Anime</a>
+<a href="#galeria">Galeria</a>
+</nav>
+
+<section id="historia" class="card">
+
+<h2>Quem é Rayquaza?</h2>
+
+<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/384.png">
+
+<p>
+Rayquaza é um Pokémon Lendário dos tipos Dragão e Voador.
+Ele vive na camada de ozônio e protege o planeta das batalhas entre
+Groudon e Kyogre.
+</p>
+
+</section>
+
+<section id="pixelmon" class="card">
+
+<h2>Pixelmon</h2>
+
+<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/384.png">
+
+<p>
+
+No Pixelmon, Rayquaza é um dos lendários mais raros do jogo.
+Possui grande poder de ataque, pode voar e é muito procurado pelos jogadores.
+
+</p>
+
+</section>
+
+<section id="cobblemon" class="card">
+
+<h2>Cobblemon</h2>
+
+<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/384.png">
+
+<p>
+
+No Cobblemon, Rayquaza possui um modelo em 3D muito detalhado.
+É um Pokémon extremamente forte para batalhas.
+
+</p>
+
+</section>
+
+<section id="anime" class="card">
+
+<h2>Anime Pokémon</h2>
+
+<p>
+
+No anime, Rayquaza aparece diversas vezes protegendo os céus e enfrentando
+outros Pokémon lendários.
+
+</p>
+
+</section>
+
+<section id="galeria" class="card">
+
+<h2>Galeria</h2>
+
+<div class="galeria">
+
+<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/384.png">
+
+<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/384.png">
+
+<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/384.png">
+
+<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/shiny/384.png">
+
+</div>
+
+</section>
+
+<footer>
+
+Projeto feito por João Pedro Vaz
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+body{
+
+margin:0;
+background:#081d17;
+font-family:Arial;
+color:white;
+
+}
+
+header{
+
+background:#0d8d5c;
+padding:30px;
+text-align:center;
+
+}
+
+nav{
+
+display:flex;
+justify-content:center;
+background:#064a31;
+padding:15px;
+gap:20px;
+
+}
+
+nav a{
+
+color:white;
+text-decoration:none;
+font-weight:bold;
+
+}
+
+.card{
+
+background:#103126;
+margin:25px auto;
+padding:25px;
+width:85%;
+max-width:900px;
+border-radius:15px;
+box-shadow:0 0 15px #00ff88;
+
+}
+
+.card img{
+
+display:block;
+margin:auto;
+width:220px;
+
+}
+
+.galeria{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:15px;
+
+}
+
+.galeria img{
+
+width:100%;
+
+}
+
+footer{
+
+background:#0d8d5c;
+text-align:center;
+padding:20px;
+
+}
+
+h2{
+
+color:#42ff9e;
+
+}
+
+p{
+
+line-height:30px;
+
+}
+alert("Bem-vindo ao mundo do Rayquaza!");
+
+const imagens = document.querySelectorAll(".galeria img");
+
+imagens.forEach(img=>{
+
+img.addEventListener("click",()=>{
+
+alert("🐉 Rayquaza é um dos Pokémon lendários mais fortes!");
+
+});
+
+});
